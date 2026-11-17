@@ -9,3 +9,10 @@ class MainPageLocators(): # переменная селектора логина
 class LoginPageLocators():
     USERNAME_FORM = (By.CSS_SELECTOR, "#loginusername")
     PASSWORD_FORM = (By.CSS_SELECTOR, "#loginpassword")
+
+class ProductPageLocators():
+    BASKET_ADD = (By.CSS_SELECTOR, '.btn-add-to-basket')
+    PRODUCT_NAME = (By.CSS_SELECTOR, ".product_main h1")
+    PRODUCT_PRICE = (By.CSS_SELECTOR, ".product_main .price_color")
+    MESSAGE_ADDED_NAME = (By.CSS_SELECTOR, "#messages .alert-success:nth-child(1) strong")
+    MESSAGE_BASKET_TOTAL = (By.CSS_SELECTOR, "#messages .alert-info strong")
