@@ -19,3 +19,4 @@ class LoginPage(BasePage):
     def should_be_password_form(self):
         # проверка, что есть форма регистрации на странице
         assert self.is_element_present(*LoginPageLocators.PASSWORD_FORM), "Form for password is not presented"
+
